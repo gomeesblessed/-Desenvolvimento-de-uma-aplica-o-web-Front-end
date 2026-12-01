@@ -7,7 +7,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f4f8;
+    background-color: #bcbdbe;
     color: #333;
     min-height: 100vh;
     display: flex;
@@ -43,7 +43,7 @@ header h1 {
 
 h2 {
     margin-bottom: 20px;
-    color: #243b55;
+    color: #171718;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
@@ -89,7 +89,7 @@ button {
     padding: 13px 20px;
     border-radius: 6px;
     cursor: pointer;
-    transition: 0.3s;
+    transition: 0.1s;
 }
 
 button:hover {
@@ -109,7 +109,7 @@ table {
 
 th,
 td {
-    padding: 14px;
+    padding: 12px;
     text-align: center;
     border-bottom: 1px solid #ddd;
 }

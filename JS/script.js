@@ -22,7 +22,7 @@ formulario.addEventListener("submit", function(event) {
     }
 
     const media = (nota1 + nota2 + nota3) / 3;
-    const situacao = media >= 7 ? "Aprovado" : "Recuperação";
+    const situacao = media >= 6 ? "Aprovado" : "Recuperação";
 
     const linha = document.createElement("tr");
 
@@ -30,7 +30,7 @@ formulario.addEventListener("submit", function(event) {
         <td>${aluno}</td>
         <td>${disciplina}</td>
         <td>${media.toFixed(2)}</td>
-        <td class="${media >= 7 ? 'aprovado' : 'recuperacao'}">${situacao}</td>
+        <td class="${media >= 6 ? 'aprovado' : 'recuperacao'}">${situacao}</td>
         <td><button type="button" class="excluir">Excluir</button></td>
     `;
 
