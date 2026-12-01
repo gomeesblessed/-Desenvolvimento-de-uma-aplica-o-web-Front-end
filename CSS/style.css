@@ -10,13 +10,12 @@ body {
     background-color: #f2f4f8;
     color: #333;
     min-height: 100vh;
-
     display: flex;
     flex-direction: column;
 }
 
 header {
-    background-color: #243b55;
+    background-color: #074d24;
     color: white;
     text-align: center;
     padding: 30px 15px;
@@ -45,6 +44,7 @@ header h1 {
 h2 {
     margin-bottom: 20px;
     color: #243b55;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 label {
@@ -63,7 +63,7 @@ input {
 }
 
 input:focus {
-    border-color: #243b55;
+    border-color: #074d24;
 }
 
 .notas {
@@ -75,8 +75,15 @@ input:focus {
     flex: 1;
 }
 
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
 button {
-    background-color: #243b55;
+    background-color: #000000;
     color: white;
     border: none;
     padding: 13px 20px;
@@ -86,7 +93,7 @@ button {
 }
 
 button:hover {
-    background-color: #385879;
+    
     transform: translateY(-2px);
 }
 
@@ -132,7 +139,7 @@ th {
 }
 
 footer {
-    background-color: #243b55;
+    background-color: #8a0c0c;
     color: white;
     text-align: center;
     padding: 18px;
