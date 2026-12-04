@@ -121,21 +121,17 @@ th {
 
 .aprovado {
     color: #16803c;
-    font-weight: bold;
+
 }
 
 .recuperacao {
     color: #c27800;
-    font-weight: bold;
+   
 }
 
 .excluir {
     background-color: #c0392b;
     padding: 8px 12px;
-}
-
-.excluir:hover {
-    background-color: #922b21;
 }
 
 footer {
@@ -146,18 +142,3 @@ footer {
     margin-top: auto;
 }
 
-@media (max-width: 600px) {
-    .notas {
-        flex-direction: column;
-        gap: 0;
-    }
-
-    header h1 {
-        font-size: 24px;
-    }
-
-    .formulario,
-    .resultado {
-        padding: 18px;
-    }
-}
